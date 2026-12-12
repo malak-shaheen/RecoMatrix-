@@ -31,7 +31,7 @@ RecoMatrix generates personalized recommendations by learning latent relationshi
 
 ## System Evaluation
 
-![Test](test.png)
+![Test](Evaluation.png)
 
 ---
 
